@@ -1,4 +1,5 @@
 .git
+.github
+.haproxy_last_updated
 Dockerfile
 README.md
-.haproxy
